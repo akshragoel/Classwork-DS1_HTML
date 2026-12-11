@@ -1,0 +1,37 @@
+.container {
+    width: 750px;
+    height: 300px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 2px solid black;
+}
+
+.inner {
+    display: inline-block;
+    width: 180px;
+    height: 250px;
+    margin: 15px;
+    padding: 10px;
+    border: 2px solid black;
+    text-align: center;
+}
+
+.inner-one {
+    background-color: lightblue;
+}
+
+.inner-two {
+    background-color: lightpink;
+}
+
+.inner-three {
+    background-color: lightgreen;
+}
+
+h2 {
+    color: black;
+}
+
+p {
+    font-size: 18px;
+}
